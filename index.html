@@ -26,26 +26,22 @@
     <img id="randomImage" alt="Случайная картинка">
 
     <script>
-      
         const images = [
-            'ffca0f6b99c0b850dc0be056f3807133.jpg',
-            'fd0b9d805b55cff5f3509b2cda3e70cc.jpg',
-            'fd0b9d805b55cff5f3509b2cda3e70cc.jpg',
+            '03ca10bed5fd8a975bcfa2516d9c70c7.jpg',
+            '3bf41ffaa0feb95ad6a46b8d9a847a51.jpg',
+            '4bf0b0e6c166b88be36348054c254ad4.jpg',
+            '7d7d963e6f8cd44e62c3b989870e8993.jpg',
+            '86fa7adbc66860bf89037445583db0e0.jpg',
+            'a749ae1baf7fc0c0e5656cef17564f10.jpg',
+            'bb60087b86c5cfea9bf4874174e84c3a.jpg',
+            'c4c2fc6b2f734fb82f3fd840624ecb86.jpg',
             'c64b096f57d5e91584717f326aa211f6.jpg',
-            'c4c2fc6b2f734fb82f3fd840624ecb86.jpg'
-            'bb60087b86c5cfea9bf4874174e84c3a.jpg'
-            'a749ae1baf7fc0c0e5656cef17564f10.jpg'
-            '86fa7adbc66860bf89037445583db0e0.jpg'
-            '7d7d963e6f8cd44e62c3b989870e8993.jpg'
-            '4bf0b0e6c166b88be36348054c254ad4.jpg'
-            '3bf41ffaa0feb95ad6a46b8d9a847a51.jpg'
-            '03ca10bed5fd8a975bcfa2516d9c70c7.jpg'
+            'ee394e38ec0d89b3543aff7a9a91a2b5.jpg',
+            'fd0b9d805b55cff5f3509b2cda3e70cc.jpg',
+            'ffca0f6b99c0b850dc0be056f3807133.jpg'
         ];
 
-        // Выбираем случайную картинку
         const randomIndex = Math.floor(Math.random() * images.length);
-        
-        // Показываем её
         document.getElementById('randomImage').src = images[randomIndex];
     </script>
 
